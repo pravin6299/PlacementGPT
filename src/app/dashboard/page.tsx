@@ -5,7 +5,7 @@ import { ReadinessScore } from "@/components/dashboard/ReadinessScore";
 import { StatCard } from "@/components/dashboard/StatCard";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { FileText, Rocket, Target, BookOpen, Code, Trophy, ChevronRight, Zap } from "lucide-react";
+import { FileText, Rocket, Target, BookOpen, Code, Trophy, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { ChartContainer, ChartTooltip, ChartTooltipContent } from "@/components/ui/chart";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, ResponsiveContainer } from "recharts";
