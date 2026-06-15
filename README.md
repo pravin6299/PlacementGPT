@@ -19,26 +19,17 @@ ElevateHire solves these problems by providing an intelligent, always-available 
 - **Readiness Index:** A unified dashboard metric that tracks overall preparation progress.
 
 ## Tech Stack
-We've used a high-performance, scalable tech stack to ensure a seamless user experience:
+We've used a high-performance, unified TypeScript tech stack:
 
-- **Frontend Framework:** [Next.js 15](https://nextjs.org/) (App Router) for high-performance server-side rendering and routing.
-- **Programming Language:** [TypeScript](https://www.typescriptlang.org/) for type-safe, robust code.
-- **UI & Styling:**
-  - [Tailwind CSS](https://tailwindcss.com/) for modern, responsive styling.
-  - [ShadCN UI](https://ui.shadcn.com/) for high-quality, accessible components.
-  - [Lucide React](https://lucide.dev/) for consistent iconography.
-- **Generative AI:**
-  - [Genkit](https://js.genkit.dev/) as the AI orchestration framework.
-  - [Google Gemini 2.5 Flash](https://deepmind.google/technologies/gemini/) for high-speed, intelligent text and analysis generation.
-- **Backend & Database:**
-  - [Firebase Firestore](https://firebase.google.com/docs/firestore) for scalable, real-time NoSQL data storage.
-  - [Firebase Authentication](https://firebase.google.com/docs/auth) for secure user identity management.
+- **Frontend & Backend Framework:** [Next.js 15](https://nextjs.org/) (App Router). We use **Server Actions** for backend logic, which eliminates the need for a separate API framework like FastAPI.
+- **Generative AI:** [Genkit](https://js.genkit.dev/) with [Google Gemini 2.5 Flash](https://deepmind.google/technologies/gemini/).
+- **Database & Auth:** [Firebase Firestore](https://firebase.google.com/docs/firestore) and [Firebase Authentication](https://firebase.google.com/docs/auth).
+- **UI & Styling:** Tailwind CSS, ShadCN UI, and Lucide React.
 
-## Getting Started
-1. **Explore the Dashboard:** Get a bird's-eye view of your readiness.
-2. **Audit Your Resume:** Upload your PDF in the Resume Auditor section.
-3. **Practice Interviews:** Start a session in the AI Mock Interviewer.
-4. **Chat with the Mentor:** Ask any career questions in the PlacementGPT section.
+## Backend Architecture
+Unlike traditional apps that might use a separate Python/FastAPI backend, ElevateHire uses a **Serverless Architecture**:
+1. **AI Flows (`src/ai/flows/`):** These are Server Actions that securely handle AI processing on the server side.
+2. **Firebase:** Handles all data persistence and user sessions directly, providing a scalable and secure backend without managing separate servers.
 
 ---
 *ElevateHire - Transforming placement preparation with Intelligence.*
