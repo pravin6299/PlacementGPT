@@ -7,8 +7,8 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Button } from "@/components/ui/button";
 import { FileText, Rocket, Target, BookOpen, Code, Trophy, ChevronRight } from "lucide-react";
 import Link from "next/link";
-import { ChartContainer, ChartTooltip, ChartTooltipContent } from "@/components/ui/chart";
-import { LineChart, Line, XAxis, YAxis, CartesianGrid, ResponsiveContainer } from "recharts";
+import { ChartContainer, ChartTooltip, ChartTooltipContent, type ChartConfig } from "@/components/ui/chart";
+import { LineChart, Line, XAxis, YAxis, CartesianGrid } from "recharts";
 import { cn } from "@/lib/utils";
 
 const performanceData = [
@@ -19,6 +19,13 @@ const performanceData = [
   { name: "Week 5", score: 68 },
   { name: "Week 6", score: 75 },
 ];
+
+const chartConfig = {
+  score: {
+    label: "Readiness Score",
+    color: "hsl(var(--primary))",
+  },
+} satisfies ChartConfig;
 
 export default function Dashboard() {
   return (
@@ -77,7 +84,7 @@ export default function Dashboard() {
             </CardHeader>
             <CardContent>
               <div className="h-[300px] w-full mt-4">
-                <ResponsiveContainer width="100%" height="100%">
+                <ChartContainer config={chartConfig}>
                   <LineChart data={performanceData}>
                     <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="hsl(var(--border))" />
                     <XAxis 
@@ -98,13 +105,13 @@ export default function Dashboard() {
                     <Line 
                       type="monotone" 
                       dataKey="score" 
-                      stroke="hsl(var(--primary))" 
+                      stroke="var(--color-score)" 
                       strokeWidth={3} 
-                      dot={{ fill: "hsl(var(--primary))", strokeWidth: 2, r: 4 }}
+                      dot={{ fill: "var(--color-score)", strokeWidth: 2, r: 4 }}
                       activeDot={{ r: 6, strokeWidth: 0 }}
                     />
                   </LineChart>
-                </ResponsiveContainer>
+                </ChartContainer>
               </div>
             </CardContent>
           </Card>
