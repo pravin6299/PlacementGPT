@@ -7,7 +7,7 @@ import { Input } from "@/components/ui/input";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { MessageSquare, Send, Bot, User, Loader2, Info } from "lucide-react";
-import { aiCareerMentorChat, type AiCareerMentorChatInput } from "@/ai/flows/ai-career-mentor-chat-flow";
+import { aiCareerMentorChat } from "@/ai/flows/ai-career-mentor-chat-flow";
 import { cn } from "@/lib/utils";
 
 export default function CareerMentor() {
