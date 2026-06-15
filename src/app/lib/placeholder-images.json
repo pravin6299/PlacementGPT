@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract tech network background",
+      "imageUrl": "https://picsum.photos/seed/tech1/1200/800",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "avatar-user",
+      "description": "User avatar",
+      "imageUrl": "https://picsum.photos/seed/user/100/100",
+      "imageHint": "person portrait"
+    }
+  ]
+}
